@@ -1,6 +1,6 @@
 # Steve Gomori
 
-I build systems other people quietly depend on, most recently a multi-tenant SaaS platform I have
+I build systems other people rely on every day, most recently a multi-tenant SaaS platform I have
 maintained and evolved for eleven years. These days most of the building happens through Claude
 Code, which moves my work from writing every line to making the architecture and interface calls and
 holding the bar on what actually gets committed. The projects pinned below were built that way,
